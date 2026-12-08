@@ -1,402 +1,216 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy and Terms of Use for Autherion City Builder, developed by ANM Digital Labs.">
-  <meta name="robots" content="index,follow">
-  <title>Privacy Policy &amp; Terms of Use | Autherion City Builder</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #172033;
-      --muted: #5e687b;
-      --accent: #2563eb;
-      --accent-dark: #1d4ed8;
-      --line: #e5eaf2;
-      --surface: #ffffff;
-      --page: #f4f7fb;
-      --soft: #eef4ff;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
-    body {
-      margin: 0;
-      background: var(--page);
-      color: var(--ink);
-      font: 16px/1.72 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    a { color: var(--accent-dark); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    a:hover { text-decoration-thickness: 2px; }
-    .site-header {
-      background: #101a30;
-      color: #fff;
-      padding: 42px 20px 36px;
-    }
-    .header-inner, main, footer { width: min(900px, calc(100% - 36px)); margin-inline: auto; }
-    .brand { color: #a9c7ff; font-size: .82rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
-    h1 { margin: 10px 0 6px; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.12; letter-spacing: -.035em; }
-    .subtitle { color: #d3dced; margin: 0; font-size: 1.05rem; }
-    .meta { color: #b9c5d8; font-size: .9rem; margin-top: 18px; }
-    main { padding: 28px 0 56px; }
-    .intro, article {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      box-shadow: 0 8px 28px rgba(20, 35, 65, .045);
-    }
-    .intro { padding: 22px 24px; margin-bottom: 20px; }
-    .intro strong { color: var(--ink); }
-    .toc { padding: 22px 24px; margin-bottom: 20px; }
-    .toc h2 { margin-top: 0; font-size: 1.15rem; }
-    .toc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; }
-    .toc a { display: block; padding: 3px 0; font-size: .94rem; }
-    article { padding: clamp(22px, 5vw, 42px); }
-    section { margin: 0 0 30px; }
-    section:last-child { margin-bottom: 0; }
-    h2 { margin: 0 0 14px; font-size: 1.55rem; line-height: 1.3; letter-spacing: -.018em; }
-    h3 { margin: 20px 0 8px; font-size: 1.08rem; }
-    p { margin: 0 0 12px; }
-    ul { margin: 8px 0 14px; padding-left: 1.35rem; }
-    li { margin: 5px 0; }
-    .part-heading {
-      margin: 0 0 24px;
-      padding: 14px 16px;
-      background: var(--soft);
-      border-left: 4px solid var(--accent);
-      border-radius: 8px;
-      font-size: 1.15rem;
-      font-weight: 750;
-    }
-    .contact {
-      padding: 16px 18px;
-      background: #f7f9fc;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-    }
-    .small { color: var(--muted); font-size: .92rem; }
-    footer { color: var(--muted); text-align: center; padding: 0 0 34px; font-size: .9rem; }
-    @media (max-width: 620px) {
-      .site-header { padding: 32px 0 28px; }
-      .toc-grid { grid-template-columns: 1fr; }
-      .intro, .toc { padding: 19px; }
-      article { padding: 22px 19px; }
-      body { font-size: 15.5px; }
-    }
-    @media print {
-      body { background: #fff; }
-      .site-header { background: #fff; color: #111; padding: 0 0 20px; }
-      .subtitle, .meta, .brand { color: #333; }
-      main { width: 100%; padding-top: 0; }
-      .intro, .toc, article { box-shadow: none; break-inside: avoid; }
-      .toc a { color: #111; }
-      footer { width: 100%; }
-    }
-  </style>
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="brand">ANM Digital Labs</div>
-      <h1>Autherion City Builder</h1>
-      <p class="subtitle">Privacy Policy and Terms of Use</p>
-      <p class="meta">Effective date: 8 December 2026 · Last updated: 8 December 2026</p>
-    </div>
-  </header>
+Summary: Autherion City Builder processes information necessary to provide city-building gameplay, save game progress, maintain application security, and support online multiplayer functionality. ANM Digital Labs does not sell your personal information.
 
-  <main>
-    <div class="intro">
-      <strong>About this document</strong>
-      <p>This document explains the privacy practices and terms governing your use of Autherion City Builder, including its gameplay, saved progress, online services, and multiplayer features where available.</p>
-      <p class="small">This policy must be checked against the services and software development kits included in the final production build before publication. Descriptions of optional or conditional features apply only when those features are enabled.</p>
-    </div>
+1. Who We Are
+Autherion City Builder is developed and provided by ANM Digital Labs ("we", "us", or "our").
 
-    <nav class="toc" aria-label="Table of contents">
-      <h2>Contents</h2>
-      <div class="toc-grid">
-        <a href="#privacy">Part I — Privacy Policy</a>
-        <a href="#who-we-are">1. Who We Are</a>
-        <a href="#information">2. Information We Process</a>
-        <a href="#permissions">3. Device Permissions</a>
-        <a href="#legal-bases">4. Legal Bases</a>
-        <a href="#providers">5. Third-Party Providers</a>
-        <a href="#sharing">6. Data Sharing and Non-Sale</a>
-        <a href="#retention">7. Data Retention</a>
-        <a href="#transfers">8. International Transfers</a>
-        <a href="#children">9. Children's Privacy</a>
-        <a href="#security">10. Data Security</a>
-        <a href="#rights">11. Your Choices and Data Rights</a>
-        <a href="#terms">Part II — Terms of Use</a>
-        <a href="#agreement">1. Agreement to Terms</a>
-        <a href="#eligibility">2. Eligibility</a>
-        <a href="#licence">3. Licence Grant</a>
-        <a href="#acceptable-use">4. Acceptable Use</a>
-        <a href="#virtual-assets">5. Gameplay and Virtual Assets</a>
-        <a href="#multiplayer">6. Multiplayer and Online Services</a>
-        <a href="#purchases">7. Purchases and Billing</a>
-        <a href="#intellectual-property">8. Intellectual Property</a>
-        <a href="#third-party">9. Third-Party Services</a>
-        <a href="#availability">10. Service Availability</a>
-        <a href="#warranty">11. Warranty Disclaimer</a>
-        <a href="#liability">12. Limitation of Liability</a>
-        <a href="#termination">13. Termination</a>
-        <a href="#governing-law">14. Governing Law</a>
-        <a href="#amendments">15. Amendments and Contact</a>
-      </div>
-    </nav>
+For privacy enquiries, data requests, or questions concerning this policy, contact us at info@anmdigital.online.
 
-    <article>
-      <section id="privacy">
-        <div class="part-heading">Part I — Privacy Policy</div>
-        <p><strong>Summary:</strong> Autherion City Builder processes information necessary to provide city-building gameplay, save game progress, maintain application security, and support online multiplayer functionality. ANM Digital Labs does not sell your personal information.</p>
-      </section>
+2. Information We Process
+Gameplay and Saved Data
+To provide the game's core functionality, the application may process:
 
-      <section id="who-we-are">
-        <h2>1. Who We Are</h2>
-        <p>Autherion City Builder is developed and provided by ANM Digital Labs ("we", "us", or "our").</p>
-        <p>For privacy enquiries, data requests, or questions concerning this policy, contact us at <a href="mailto:info@anmdigital.online">info@anmdigital.online</a>.</p>
-      </section>
+City-building progress and development status.
+Buildings, structures, and construction information.
+In-game resources, currencies, and statistics.
+Player achievements, levels, and milestones.
+Game settings and customization preferences.
+Saved games and gameplay history.
+Depending on the features you use, this information may be stored locally on your device or transmitted to online game infrastructure for synchronization and multiplayer functionality.
 
-      <section id="information">
-        <h2>2. Information We Process</h2>
-        <h3>Gameplay and Saved Data</h3>
-        <p>To provide the game's core functionality, the application may process:</p>
-        <ul>
-          <li>City-building progress and development status.</li>
-          <li>Buildings, structures, and construction information.</li>
-          <li>In-game resources, currencies, and statistics.</li>
-          <li>Player achievements, levels, and milestones.</li>
-          <li>Game settings and customization preferences.</li>
-          <li>Saved games and gameplay history.</li>
-        </ul>
-        <p>Depending on the features you use, this information may be stored locally on your device or transmitted to online game infrastructure for synchronization and multiplayer functionality.</p>
+Player Profile and Account Information
+Where account or multiplayer functionality is enabled, we may process player identifiers, usernames and display names, profile information, authentication identifiers, multiplayer account and session information, and account preferences.
 
-        <h3>Player Profile and Account Information</h3>
-        <p>Where account or multiplayer functionality is enabled, we may process player identifiers, usernames and display names, profile information, authentication identifiers, multiplayer account and session information, and account preferences.</p>
-        <p>Authentication credentials, where applicable, are handled through the relevant authentication infrastructure.</p>
+Authentication credentials, where applicable, are handled through the relevant authentication infrastructure.
 
-        <h3>Device and Technical Information</h3>
-        <p>To maintain application stability, compatibility, and security, technical services may process device model and operating system version, application version, device or installation identifiers where required, crash reports, diagnostic information, performance and error logs, and network connection information.</p>
+Device and Technical Information
+To maintain application stability, compatibility, and security, technical services may process device model and operating system version, application version, device or installation identifiers where required, crash reports, diagnostic information, performance and error logs, and network connection information.
 
-        <h3>Multiplayer and Online Gameplay</h3>
-        <p>When you use online multiplayer features, the game may process player identifiers and display names, multiplayer session information, city and gameplay synchronization data, player interactions and shared game content, server connection information, and game activity needed to maintain multiplayer functionality.</p>
-        <p>Certain gameplay information may be visible to other participants in multiplayer sessions.</p>
+Multiplayer and Online Gameplay
+When you use online multiplayer features, the game may process player identifiers and display names, multiplayer session information, city and gameplay synchronization data, player interactions and shared game content, server connection information, and game activity needed to maintain multiplayer functionality.
 
-        <h3>Purchases and Premium Features</h3>
-        <p>If optional in-app purchases or premium features are offered, transactions are processed through Google Play or another supported platform billing service. We may receive purchase verification information, transaction identifiers, and entitlement status to provide purchased features. We do not collect or store complete payment card numbers or banking credentials.</p>
+Certain gameplay information may be visible to other participants in multiplayer sessions.
 
-        <h3>Customer Support Communications</h3>
-        <p>If you contact us by email, we may retain your email address and message contents to respond to your enquiry, investigate reported problems, and provide technical support.</p>
-      </section>
+Purchases and Premium Features
+If optional in-app purchases or premium features are offered, transactions are processed through Google Play or another supported platform billing service. We may receive purchase verification information, transaction identifiers, and entitlement status to provide purchased features. We do not collect or store complete payment card numbers or banking credentials.
 
-      <section id="permissions">
-        <h2>3. Device Permissions and Their Purposes</h2>
-        <p>Depending on the features enabled in the application, the following permissions or device capabilities may be used:</p>
-        <ul>
-          <li><strong>Internet:</strong> Required for online multiplayer, server communication, downloading game resources, and accessing online services.</li>
-          <li><strong>Network State:</strong> Used to determine network connectivity and manage connections to game servers.</li>
-          <li><strong>Notifications:</strong> Used for optional game notifications, updates, and gameplay-related reminders, where implemented.</li>
-          <li><strong>Photo and Media Picker:</strong> Used only when a supported feature allows you to voluntarily select an image or other media.</li>
-          <li><strong>Storage:</strong> Used where necessary to save, retrieve, or manage locally stored game resources and saved data.</li>
-          <li><strong>Device Information:</strong> Used by platform services for compatibility, diagnostics, application security, and service functionality.</li>
-        </ul>
-        <p>Permissions are requested only where necessary for supported application functionality. You may revoke optional permissions through your device settings.</p>
-      </section>
+Customer Support Communications
+If you contact us by email, we may retain your email address and message contents to respond to your enquiry, investigate reported problems, and provide technical support.
 
-      <section id="legal-bases">
-        <h2>4. Legal Bases for Processing</h2>
-        <p>Where applicable, we process information under the following legal bases:</p>
-        <ul>
-          <li><strong>Contract Performance:</strong> To provide gameplay, account services, purchases, and multiplayer functionality.</li>
-          <li><strong>Consent:</strong> For optional permissions and processing activities that require consent.</li>
-          <li><strong>Legitimate Interests:</strong> To maintain game security, prevent fraud, improve stability, and troubleshoot technical problems.</li>
-          <li><strong>Legal Obligations:</strong> To comply with applicable laws and regulatory requirements.</li>
-        </ul>
-      </section>
+3. Device Permissions and Their Purposes
+Depending on the features enabled in the application, the following permissions or device capabilities may be used:
 
-      <section id="providers">
-        <h2>5. Third-Party Service Providers</h2>
-        <p>Autherion City Builder may rely on third-party infrastructure and services to operate its features. Depending on the production configuration, these may include:</p>
-        <ul>
-          <li>Google Play Services and Google Play Billing.</li>
-          <li>Cloud hosting and multiplayer server providers.</li>
-          <li>Authentication and database infrastructure, where enabled.</li>
-          <li>Application distribution and update services.</li>
-          <li>Crash diagnostics and analytics providers, where integrated.</li>
-        </ul>
-        <p>Third-party providers process information according to their respective privacy policies and applicable contractual obligations. We do not control the independent privacy practices of third-party services.</p>
-      </section>
+Internet: Required for online multiplayer, server communication, downloading game resources, and accessing online services.
+Network State: Used to determine network connectivity and manage connections to game servers.
+Notifications: Used for optional game notifications, updates, and gameplay-related reminders, where implemented.
+Photo and Media Picker: Used only when a supported feature allows you to voluntarily select an image or other media.
+Storage: Used where necessary to save, retrieve, or manage locally stored game resources and saved data.
+Device Information: Used by platform services for compatibility, diagnostics, application security, and service functionality.
+Permissions are requested only where necessary for supported application functionality. You may revoke optional permissions through your device settings.
 
-      <section id="sharing">
-        <h2>6. Data Sharing and Non-Sale</h2>
-        <p>We do not sell, rent, or trade your personal information to data brokers or third-party advertisers.</p>
-        <p>Information may be shared with infrastructure and service providers where reasonably necessary to operate, secure, and maintain the game. Information may also be disclosed where required by law or necessary to protect the rights, security, and legitimate interests of ANM Digital Labs and its users.</p>
-        <p>In multiplayer sessions, relevant player identifiers, display names, and gameplay information may be shared with other participating players.</p>
-      </section>
+4. Legal Bases for Processing
+Where applicable, we process information under the following legal bases:
 
-      <section id="retention">
-        <h2>7. Data Retention</h2>
-        <p>Game data stored locally remains on your device until you delete it, clear application storage, or uninstall the application, subject to your device's backup settings.</p>
-        <p>Information stored on remote infrastructure may be retained for as long as necessary to provide game services, maintain multiplayer functionality, protect application security, and satisfy applicable legal obligations.</p>
-        <p>Support communications are retained only as long as reasonably necessary to resolve enquiries and maintain relevant records.</p>
-      </section>
+Contract Performance: To provide gameplay, account services, purchases, and multiplayer functionality.
+Consent: For optional permissions and processing activities that require consent.
+Legitimate Interests: To maintain game security, prevent fraud, improve stability, and troubleshoot technical problems.
+Legal Obligations: To comply with applicable laws and regulatory requirements.
+5. Third-Party Service Providers
+Autherion City Builder may rely on third-party infrastructure and services to operate its features. Depending on the production configuration, these may include:
 
-      <section id="transfers">
-        <h2>8. International Data Transfers</h2>
-        <p>Our technical infrastructure and service providers may operate in different countries. Where personal information is transferred internationally, appropriate safeguards will be applied as required by applicable data protection legislation.</p>
-      </section>
+Google Play Services and Google Play Billing.
+Cloud hosting and multiplayer server providers.
+Authentication and database infrastructure, where enabled.
+Application distribution and update services.
+Crash diagnostics and analytics providers, where integrated.
+Third-party providers process information according to their respective privacy policies and applicable contractual obligations. We do not control the independent privacy practices of third-party services.
 
-      <section id="children">
-        <h2>9. Children's Privacy</h2>
-        <p>Autherion City Builder is intended for a general gaming audience. We do not knowingly collect personal information from children in circumstances where parental consent or other legal authorization is required and has not been obtained.</p>
-        <p>Parents or legal guardians who believe that a child has provided personal information inappropriately may contact us at <a href="mailto:info@anmdigital.online">info@anmdigital.online</a>.</p>
-      </section>
+6. Data Sharing and Non-Sale
+We do not sell, rent, or trade your personal information to data brokers or third-party advertisers.
 
-      <section id="security">
-        <h2>10. Data Security</h2>
-        <p>We implement reasonable technical and organizational security measures to protect information against unauthorized access, accidental disclosure, data loss or corruption, unauthorized modification, misuse of game services, and unauthorized access to multiplayer infrastructure.</p>
-        <p>Where appropriate, communications between the application and online services use encrypted connections. However, no digital storage system or internet transmission can be guaranteed to be completely secure.</p>
-      </section>
+Information may be shared with infrastructure and service providers where reasonably necessary to operate, secure, and maintain the game. Information may also be disclosed where required by law or necessary to protect the rights, security, and legitimate interests of ANM Digital Labs and its users.
 
-      <section id="rights">
-        <h2>11. Your Choices and Data Rights</h2>
-        <p>Subject to applicable privacy legislation, including GDPR, UK GDPR, CCPA/CPRA, and KVKK, you may have the right to:</p>
-        <ul>
-          <li>Request access to your personal information.</li>
-          <li>Request correction of inaccurate information.</li>
-          <li>Request deletion of personal information.</li>
-          <li>Object to certain processing activities.</li>
-          <li>Request restrictions on processing.</li>
-          <li>Withdraw consent where processing is based on consent.</li>
-          <li>Request information about relevant data-sharing practices.</li>
-        </ul>
-        <p>You may also manage device permissions through your operating system settings.</p>
-        <p>For privacy requests, contact <a href="mailto:info@anmdigital.online">info@anmdigital.online</a>.</p>
-      </section>
+In multiplayer sessions, relevant player identifiers, display names, and gameplay information may be shared with other participating players.
 
-      <section id="terms">
-        <div class="part-heading">Part II — Terms of Use</div>
-        <p>These Terms of Use govern access to and use of the Autherion City Builder application and its associated services.</p>
-      </section>
+7. Data Retention
+Game data stored locally remains on your device until you delete it, clear application storage, or uninstall the application, subject to your device's backup settings.
 
-      <section id="agreement">
-        <h2>1. Agreement to Terms</h2>
-        <p>By downloading, installing, accessing, or using Autherion City Builder, you agree to these Terms of Use and the Privacy Policy. If you do not agree with these terms, you should discontinue use of the application.</p>
-      </section>
+Information stored on remote infrastructure may be retained for as long as necessary to provide game services, maintain multiplayer functionality, protect application security, and satisfy applicable legal obligations.
 
-      <section id="eligibility">
-        <h2>2. Eligibility</h2>
-        <p>You must have the legal capacity required by applicable law to agree to these terms. Minors must use the application under appropriate parental or legal guardian supervision.</p>
-      </section>
+Support communications are retained only as long as reasonably necessary to resolve enquiries and maintain relevant records.
 
-      <section id="licence">
-        <h2>3. Licence Grant</h2>
-        <p>ANM Digital Labs grants you a limited, revocable, non-exclusive, non-transferable licence to install and use Autherion City Builder for personal, lawful, non-commercial entertainment purposes.</p>
-        <p>This licence does not transfer ownership of the application or its intellectual property.</p>
-      </section>
+8. International Data Transfers
+Our technical infrastructure and service providers may operate in different countries. Where personal information is transferred internationally, appropriate safeguards will be applied as required by applicable data protection legislation.
 
-      <section id="acceptable-use">
-        <h2>4. Acceptable Use</h2>
-        <p>You agree not to:</p>
-        <ul>
-          <li>Reverse engineer, decompile, or disassemble the application, except where expressly permitted by law.</li>
-          <li>Modify or distribute unauthorized versions of the game.</li>
-          <li>Circumvent application security or purchase verification.</li>
-          <li>Exploit bugs, vulnerabilities, or multiplayer systems.</li>
-          <li>Use cheats, bots, or unauthorized automation to manipulate gameplay.</li>
-          <li>Interfere with game servers or other players.</li>
-          <li>Distribute malware or malicious content.</li>
-          <li>Use the application for unlawful purposes.</li>
-          <li>Attempt unauthorized access to other players' accounts or game data.</li>
-        </ul>
-        <p>We reserve the right to take reasonable action against violations of these requirements.</p>
-      </section>
+9. Children's Privacy
+Autherion City Builder is intended for a general gaming audience. We do not knowingly collect personal information from children in circumstances where parental consent or other legal authorization is required and has not been obtained.
 
-      <section id="virtual-assets">
-        <h2>5. Gameplay and Virtual Assets</h2>
-        <p>Autherion City Builder provides a virtual city-building environment in which players may construct buildings, manage resources, develop cities, and participate in other gameplay activities.</p>
-        <p>In-game currencies, resources, buildings, achievements, and other virtual assets are provided for use within the game. Unless expressly stated otherwise, virtual assets have no real-world monetary value, cannot be exchanged for real-world money, cannot be transferred outside supported game functionality, and do not represent ownership of real-world property or assets.</p>
-        <p>We reserve the right to adjust game balance, virtual resources, and gameplay mechanics when reasonably necessary.</p>
-      </section>
+Parents or legal guardians who believe that a child has provided personal information inappropriately may contact us at info@anmdigital.online.
 
-      <section id="multiplayer">
-        <h2>6. Multiplayer and Online Services</h2>
-        <p>Where multiplayer functionality is available, players may connect to online game servers and interact with other participants.</p>
-        <p>Multiplayer functionality depends on server availability, network connectivity, and compatible application versions. We do not guarantee uninterrupted multiplayer availability.</p>
-        <p>Players must not exploit multiplayer systems, interfere with other participants, or attempt unauthorized access to game infrastructure.</p>
-        <p>We may temporarily restrict multiplayer access where necessary to protect service security, fairness, and stability.</p>
-      </section>
+10. Data Security
+We implement reasonable technical and organizational security measures to protect information against unauthorized access, accidental disclosure, data loss or corruption, unauthorized modification, misuse of game services, and unauthorized access to multiplayer infrastructure.
 
-      <section id="purchases">
-        <h2>7. Purchases, Billing and Refunds</h2>
-        <p>Optional in-app purchases and premium features, where available, are processed through the applicable application distribution platform, including Google Play Store.</p>
-        <p>All transactions are subject to the billing, payment, cancellation, and refund policies of the relevant platform.</p>
-        <p>ANM Digital Labs does not directly collect or store complete payment card information through the application. Purchased digital features and entitlements are subject to the applicable platform's purchase and refund rules.</p>
-      </section>
+Where appropriate, communications between the application and online services use encrypted connections. However, no digital storage system or internet transmission can be guaranteed to be completely secure.
 
-      <section id="intellectual-property">
-        <h2>8. Intellectual Property</h2>
-        <p>Autherion City Builder, including its software, original game mechanics, branding, graphics, user interface, visual assets, and original content, is protected by applicable intellectual property laws.</p>
-        <p>Unless otherwise indicated, these materials belong to ANM Digital Labs or are used under appropriate licences.</p>
-        <p>You may not reproduce, redistribute, commercially exploit, or create unauthorized derivative works from protected materials without permission.</p>
-        <p>Third-party components and assets remain subject to their respective licences and ownership rights.</p>
-      </section>
+11. Your Choices and Data Rights
+Subject to applicable privacy legislation, including GDPR, UK GDPR, CCPA/CPRA, and KVKK, you may have the right to:
 
-      <section id="third-party">
-        <h2>9. Third-Party Services and Links</h2>
-        <p>The application may integrate with or provide access to third-party platforms, services, and websites.</p>
-        <p>We are not responsible for the independent content, availability, security, or privacy practices of third-party services. Your use of such services may be subject to additional third-party terms and conditions.</p>
-      </section>
+Request access to your personal information.
+Request correction of inaccurate information.
+Request deletion of personal information.
+Object to certain processing activities.
+Request restrictions on processing.
+Withdraw consent where processing is based on consent.
+Request information about relevant data-sharing practices.
+You may also manage device permissions through your operating system settings.
 
-      <section id="availability">
-        <h2>10. Service Availability and Updates</h2>
-        <p>We may update, modify, improve, suspend, or discontinue application features when reasonably necessary. Updates may include new buildings and construction systems, gameplay improvements, multiplayer enhancements, security and technical fixes, performance improvements, and compatibility updates.</p>
-        <p>We do not guarantee uninterrupted or permanent availability of online services.</p>
-      </section>
+For privacy requests, contact info@anmdigital.online.
 
-      <section id="warranty">
-        <h2>11. Warranty Disclaimer</h2>
-        <p>To the fullest extent permitted by applicable law, Autherion City Builder is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, whether express or implied.</p>
-        <p>We do not guarantee that the application will always be error-free, uninterrupted, or compatible with every device or operating system.</p>
-        <p>Nothing in these terms excludes consumer rights or warranties that cannot legally be excluded.</p>
-      </section>
+Part II — Terms of Use
+These Terms of Use govern access to and use of the Autherion City Builder application and its associated services.
 
-      <section id="liability">
-        <h2>12. Limitation of Liability</h2>
-        <p>To the maximum extent permitted by applicable law, ANM Digital Labs shall not be liable for indirect, incidental, special, or consequential damages arising from the use or inability to use the application.</p>
-        <p>This limitation does not exclude liability that cannot legally be excluded, including liability for fraud, intentional misconduct, or applicable statutory consumer rights.</p>
-      </section>
+1. Agreement to Terms
+By downloading, installing, accessing, or using Autherion City Builder, you agree to these Terms of Use and the Privacy Policy. If you do not agree with these terms, you should discontinue use of the application.
 
-      <section id="termination">
-        <h2>13. Termination and Suspension</h2>
-        <p>We may suspend or restrict access to certain services where users violate these Terms, compromise application security, engage in fraudulent activity, or interfere with other players.</p>
-        <p>Where appropriate, we may take action to protect multiplayer infrastructure and the integrity of the game. Users may discontinue use of the application at any time.</p>
-      </section>
+2. Eligibility
+You must have the legal capacity required by applicable law to agree to these terms. Minors must use the application under appropriate parental or legal guardian supervision.
 
-      <section id="governing-law">
-        <h2>14. Governing Law and Dispute Resolution</h2>
-        <p>These Terms are subject to applicable laws and regulations. Any disputes should first be submitted for informal resolution by contacting <a href="mailto:info@anmdigital.online">info@anmdigital.online</a>.</p>
-        <p>Nothing in this section limits any mandatory rights or remedies available to consumers under applicable law.</p>
-      </section>
+3. Licence Grant
+ANM Digital Labs grants you a limited, revocable, non-exclusive, non-transferable licence to install and use Autherion City Builder for personal, lawful, non-commercial entertainment purposes.
 
-      <section id="amendments">
-        <h2>15. Amendments and Contact</h2>
-        <p>We may update this Privacy Policy and Terms of Use to reflect changes in application functionality, infrastructure, or legal requirements. Updated versions will be published on our official legal webpage, together with the applicable revision date.</p>
-        <div class="contact">
-          <p><strong>Developer:</strong> ANM Digital Labs</p>
-          <p><strong>Application:</strong> Autherion City Builder</p>
-          <p><strong>Package ID:</strong> com.anmdigitallabs.atherionhq</p>
-          <p><strong>Email:</strong> <a href="mailto:info@anmdigital.online">info@anmdigital.online</a></p>
-          <p><strong>Website:</strong> <a href="https://anmdigital.online" target="_blank" rel="noopener noreferrer">https://anmdigital.online</a></p>
-        </div>
-      </section>
+This licence does not transfer ownership of the application or its intellectual property.
 
-      <p class="small"><strong>Autherion City Builder</strong><br>Developed by ANM Digital Labs.<br>© 2026 ANM Digital Labs. All rights reserved.</p>
-    </article>
-  </main>
+4. Acceptable Use
+You agree not to:
 
-  <footer>
-    <p>Autherion City Builder · ANM Digital Labs · <a href="mailto:info@anmdigital.online">Contact</a></p>
-  </footer>
-</body>
-</html>
+Reverse engineer, decompile, or disassemble the application, except where expressly permitted by law.
+Modify or distribute unauthorized versions of the game.
+Circumvent application security or purchase verification.
+Exploit bugs, vulnerabilities, or multiplayer systems.
+Use cheats, bots, or unauthorized automation to manipulate gameplay.
+Interfere with game servers or other players.
+Distribute malware or malicious content.
+Use the application for unlawful purposes.
+Attempt unauthorized access to other players' accounts or game data.
+We reserve the right to take reasonable action against violations of these requirements.
+
+5. Gameplay and Virtual Assets
+Autherion City Builder provides a virtual city-building environment in which players may construct buildings, manage resources, develop cities, and participate in other gameplay activities.
+
+In-game currencies, resources, buildings, achievements, and other virtual assets are provided for use within the game. Unless expressly stated otherwise, virtual assets have no real-world monetary value, cannot be exchanged for real-world money, cannot be transferred outside supported game functionality, and do not represent ownership of real-world property or assets.
+
+We reserve the right to adjust game balance, virtual resources, and gameplay mechanics when reasonably necessary.
+
+6. Multiplayer and Online Services
+Where multiplayer functionality is available, players may connect to online game servers and interact with other participants.
+
+Multiplayer functionality depends on server availability, network connectivity, and compatible application versions. We do not guarantee uninterrupted multiplayer availability.
+
+Players must not exploit multiplayer systems, interfere with other participants, or attempt unauthorized access to game infrastructure.
+
+We may temporarily restrict multiplayer access where necessary to protect service security, fairness, and stability.
+
+7. Purchases, Billing and Refunds
+Optional in-app purchases and premium features, where available, are processed through the applicable application distribution platform, including Google Play Store.
+
+All transactions are subject to the billing, payment, cancellation, and refund policies of the relevant platform.
+
+ANM Digital Labs does not directly collect or store complete payment card information through the application. Purchased digital features and entitlements are subject to the applicable platform's purchase and refund rules.
+
+8. Intellectual Property
+Autherion City Builder, including its software, original game mechanics, branding, graphics, user interface, visual assets, and original content, is protected by applicable intellectual property laws.
+
+Unless otherwise indicated, these materials belong to ANM Digital Labs or are used under appropriate licences.
+
+You may not reproduce, redistribute, commercially exploit, or create unauthorized derivative works from protected materials without permission.
+
+Third-party components and assets remain subject to their respective licences and ownership rights.
+
+9. Third-Party Services and Links
+The application may integrate with or provide access to third-party platforms, services, and websites.
+
+We are not responsible for the independent content, availability, security, or privacy practices of third-party services. Your use of such services may be subject to additional third-party terms and conditions.
+
+10. Service Availability and Updates
+We may update, modify, improve, suspend, or discontinue application features when reasonably necessary. Updates may include new buildings and construction systems, gameplay improvements, multiplayer enhancements, security and technical fixes, performance improvements, and compatibility updates.
+
+We do not guarantee uninterrupted or permanent availability of online services.
+
+11. Warranty Disclaimer
+To the fullest extent permitted by applicable law, Autherion City Builder is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, whether express or implied.
+
+We do not guarantee that the application will always be error-free, uninterrupted, or compatible with every device or operating system.
+
+Nothing in these terms excludes consumer rights or warranties that cannot legally be excluded.
+
+12. Limitation of Liability
+To the maximum extent permitted by applicable law, ANM Digital Labs shall not be liable for indirect, incidental, special, or consequential damages arising from the use or inability to use the application.
+
+This limitation does not exclude liability that cannot legally be excluded, including liability for fraud, intentional misconduct, or applicable statutory consumer rights.
+
+13. Termination and Suspension
+We may suspend or restrict access to certain services where users violate these Terms, compromise application security, engage in fraudulent activity, or interfere with other players.
+
+Where appropriate, we may take action to protect multiplayer infrastructure and the integrity of the game. Users may discontinue use of the application at any time.
+
+14. Governing Law and Dispute Resolution
+These Terms are subject to applicable laws and regulations. Any disputes should first be submitted for informal resolution by contacting info@anmdigital.online.
+
+Nothing in this section limits any mandatory rights or remedies available to consumers under applicable law.
+
+15. Amendments and Contact
+We may update this Privacy Policy and Terms of Use to reflect changes in application functionality, infrastructure, or legal requirements. Updated versions will be published on our official legal webpage, together with the applicable revision date.
+
+Developer: ANM Digital Labs
+
+Application: Autherion City Builder
+
+Package ID: com.anmdigitallabs.atherionhq
+
+Email: info@anmdigital.online
+
+Website: https://anmdigital.online
+
+Autherion City Builder
+Developed by ANM Digital Labs.
+© 2026 ANM Digital Labs. All rights reserved.
+
